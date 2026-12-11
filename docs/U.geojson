@@ -19660,6 +19660,536 @@
         "coordinates": [
           [
             [
+              162.91654985605118,
+              52.928083416182204
+            ],
+            [
+              162.8999711899209,
+              52.806008049347284
+            ],
+            [
+              162.87365694337785,
+              52.68456398522568
+            ],
+            [
+              162.83774929142936,
+              52.56403682331332
+            ],
+            [
+              162.7924099835112,
+              52.44470772731156
+            ],
+            [
+              162.7378193328285,
+              52.32685286934182
+            ],
+            [
+              162.67417521771355,
+              52.210742902477826
+            ],
+            [
+              162.6016920998633,
+              52.096642461047175
+            ],
+            [
+              162.5206000635599,
+              51.98480968805454
+            ],
+            [
+              162.43114387925561,
+              51.8754957890017
+            ],
+            [
+              162.33358209423497,
+              51.76894461132243
+            ],
+            [
+              162.22818615244466,
+              51.66539224861206
+            ],
+            [
+              162.11523954501436,
+              51.56506666880759
+            ],
+            [
+              161.99503699247606,
+              51.46818736546619
+            ],
+            [
+              161.86788365922578,
+              51.37496503129294
+            ],
+            [
+              161.73409440035903,
+              51.28560125308189
+            ],
+            [
+              161.59399304064667,
+              51.20028822725746
+            ],
+            [
+              161.44791168509965,
+              51.11920849523129
+            ],
+            [
+              161.29619006029486,
+              51.0425346978259
+            ],
+            [
+              161.13917488539664,
+              50.97042934805437
+            ],
+            [
+              160.9772192716104,
+              50.903044621588606
+            ],
+            [
+              160.8106821486331,
+              50.84052216429321
+            ],
+            [
+              160.6399277165285,
+              50.78299291624785
+            ],
+            [
+              160.46532492133943,
+              50.73057695172813
+            ],
+            [
+              160.28724695265817,
+              50.68338333466197
+            ],
+            [
+              160.10607076130256,
+              50.64150998912492
+            ],
+            [
+              159.92217659518946,
+              50.60504358448419
+            ],
+            [
+              159.73594755145317,
+              50.57405943484603
+            ],
+            [
+              159.54776914282428,
+              50.548621412505426
+            ],
+            [
+              159.3580288762613,
+              50.528781875140055
+            ],
+            [
+              159.16711584181058,
+              50.51458160653229
+            ],
+            [
+              158.97542030965843,
+              50.50604977064387
+            ],
+            [
+              158.783333333333,
+              50.503203878908195
+            ],
+            [
+              158.59124635700755,
+              50.50604977064387
+            ],
+            [
+              158.3995508248554,
+              50.51458160653229
+            ],
+            [
+              158.20863779040468,
+              50.528781875140055
+            ],
+            [
+              158.0188975238417,
+              50.548621412505426
+            ],
+            [
+              157.83071911521282,
+              50.57405943484603
+            ],
+            [
+              157.64449007147653,
+              50.60504358448419
+            ],
+            [
+              157.46059590536342,
+              50.64150998912492
+            ],
+            [
+              157.27941971400782,
+              50.68338333466197
+            ],
+            [
+              157.10134174532655,
+              50.73057695172813
+            ],
+            [
+              156.9267389501375,
+              50.78299291624785
+            ],
+            [
+              156.75598451803288,
+              50.84052216429321
+            ],
+            [
+              156.58944739505557,
+              50.903044621588606
+            ],
+            [
+              156.42749178126934,
+              50.97042934805437
+            ],
+            [
+              156.27047660637112,
+              51.0425346978259
+            ],
+            [
+              156.11875498156633,
+              51.11920849523129
+            ],
+            [
+              155.97267362601931,
+              51.20028822725746
+            ],
+            [
+              155.83257226630695,
+              51.28560125308189
+            ],
+            [
+              155.6987830074402,
+              51.37496503129294
+            ],
+            [
+              155.5716296741899,
+              51.4681873654662
+            ],
+            [
+              155.45142712165162,
+              51.56506666880759
+            ],
+            [
+              155.33848051422132,
+              51.665392248612065
+            ],
+            [
+              155.233084572431,
+              51.768944611322425
+            ],
+            [
+              155.13552278741034,
+              51.8754957890017
+            ],
+            [
+              155.04606660310608,
+              51.98480968805455
+            ],
+            [
+              154.96497456680268,
+              52.096642461047175
+            ],
+            [
+              154.89249144895243,
+              52.210742902477826
+            ],
+            [
+              154.82884733383747,
+              52.32685286934182
+            ],
+            [
+              154.7742566831548,
+              52.44470772731155
+            ],
+            [
+              154.72891737523662,
+              52.56403682331332
+            ],
+            [
+              154.69300972328813,
+              52.68456398522568
+            ],
+            [
+              154.66669547674508,
+              52.806008049347284
+            ],
+            [
+              154.6501168106148,
+              52.928083416182204
+            ],
+            [
+              154.64339530846217,
+              53.05050063496872
+            ],
+            [
+              154.64663094552984,
+              53.17296701722786
+            ],
+            [
+              154.65990107932373,
+              53.2951872794325
+            ],
+            [
+              154.68325945584468,
+              53.4168642146938
+            ],
+            [
+              154.7167352404836,
+              53.53769939312805
+            ],
+            [
+              154.7603320834071,
+              53.657393890305315
+            ],
+            [
+              154.81402723002228,
+              53.775649042889654
+            ],
+            [
+              154.87777068780088,
+              53.892167230261855
+            ],
+            [
+              154.95148446134354,
+              54.0066526805708
+            ],
+            [
+              155.03506186804708,
+              54.11881229929128
+            ],
+            [
+              155.12836694707738,
+              54.228356517978476
+            ],
+            [
+              155.23123397452454,
+              54.33500016050599
+            ],
+            [
+              155.34346709759762,
+              54.438463323661935
+            ],
+            [
+              155.46484010048263,
+              54.53847226856143
+            ],
+            [
+              155.59509631402065,
+              54.63476031892176
+            ],
+            [
+              155.73394868064443,
+              54.72706876184721
+            ],
+            [
+              155.88107998503068,
+              54.815147746390785
+            ],
+            [
+              156.036143259678,
+              54.89875717481219
+            ],
+            [
+              156.19876237310405,
+              54.97766758114166
+            ],
+            [
+              156.36853280658204,
+              55.05166099140002
+            ],
+            [
+              156.5450226233212,
+              55.120531759623475
+            ],
+            [
+              156.7277736317617,
+              55.18408737370836
+            ],
+            [
+              156.9163027422395,
+              55.242149225031554
+            ],
+            [
+              157.1101035137149,
+              55.29455333582558
+            ],
+            [
+              157.30864788460778,
+              55.34115103839654
+            ],
+            [
+              157.51138807908808,
+              55.381809600473076
+            ],
+            [
+              157.7177586775002,
+              55.41641279126524
+            ],
+            [
+              157.9271788370107,
+              55.444861383193164
+            ],
+            [
+              158.1390546461278,
+              55.467073584713894
+            ],
+            [
+              158.3527815945103,
+              55.48298540022372
+            ],
+            [
+              158.56774713752023,
+              55.492550913636265
+            ],
+            [
+              158.783333333333,
+              55.49574249292251
+            ],
+            [
+              158.99891952914575,
+              55.492550913636265
+            ],
+            [
+              159.21388507215568,
+              55.482985400223725
+            ],
+            [
+              159.4276120205382,
+              55.46707358471391
+            ],
+            [
+              159.63948782965528,
+              55.44486138319317
+            ],
+            [
+              159.84890798916578,
+              55.41641279126524
+            ],
+            [
+              160.0552785875779,
+              55.38180960047308
+            ],
+            [
+              160.2580187820582,
+              55.34115103839654
+            ],
+            [
+              160.45656315295105,
+              55.29455333582558
+            ],
+            [
+              160.65036392442647,
+              55.242149225031554
+            ],
+            [
+              160.8388930349043,
+              55.18408737370836
+            ],
+            [
+              161.0216440433448,
+              55.120531759623475
+            ],
+            [
+              161.19813386008394,
+              55.05166099140002
+            ],
+            [
+              161.36790429356193,
+              54.97766758114166
+            ],
+            [
+              161.53052340698798,
+              54.89875717481218
+            ],
+            [
+              161.6855866816353,
+              54.815147746390785
+            ],
+            [
+              161.83271798602155,
+              54.72706876184721
+            ],
+            [
+              161.97157035264533,
+              54.63476031892176
+            ],
+            [
+              162.10182656618335,
+              54.53847226856143
+            ],
+            [
+              162.22319956906836,
+              54.438463323661935
+            ],
+            [
+              162.33543269214144,
+              54.33500016050599
+            ],
+            [
+              162.43829971958863,
+              54.22835651797849
+            ],
+            [
+              162.5316047986189,
+              54.11881229929128
+            ],
+            [
+              162.61518220532244,
+              54.0066526805708
+            ],
+            [
+              162.6888959788651,
+              53.892167230261855
+            ],
+            [
+              162.7526394366437,
+              53.775649042889654
+            ],
+            [
+              162.8063345832589,
+              53.657393890305315
+            ],
+            [
+              162.8499314261824,
+              53.53769939312805
+            ],
+            [
+              162.8834072108213,
+              53.416864214693796
+            ],
+            [
+              162.90676558734225,
+              53.295187279432504
+            ],
+            [
+              162.92003572113614,
+              53.17296701722786
+            ],
+            [
+              162.9232713582038,
+              53.05050063496872
+            ],
+            [
+              162.91654985605118,
+              52.928083416182204
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "U1750/26 for Sokol Airport",
+        "text": "From: 2026-12-13 21:00:00+00:00\nTo: 2026-12-14 05:00:00+00:00\n\nKHALAKTYRKA NDB HY 710 KHZ Unserviceable."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               119.40343258079253,
               56.268666394862834
             ],
@@ -36700,536 +37230,6 @@
         ]
       },
       "properties": {
-        "title": "U1748/26 for None",
-        "text": "From: 2026-12-10 14:32:00+00:00\nTo: 2026-12-10 23:59:00+00:00\n\nGORKA DME GNB 114.1MHZ Operation UP TO DIST 197KM."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              37.29195191883847,
-              59.723680475692966
-            ],
-            [
-              37.26808024709543,
-              59.601926076151855
-            ],
-            [
-              37.23267526247762,
-              59.480899845816225
-            ],
-            [
-              37.185941904109626,
-              59.36088348794162
-            ],
-            [
-              37.128106335888596,
-              59.242153464180284
-            ],
-            [
-              37.059414519500805,
-              59.12498049962463
-            ],
-            [
-              36.980130834705975,
-              59.00962912046077
-            ],
-            [
-              36.890536751906005,
-              58.896357222870016
-            ],
-            [
-              36.79092956082223,
-              58.785415671755366
-            ],
-            [
-              36.681621158022274,
-              58.67704792783538
-            ],
-            [
-              36.56293689506525,
-              58.57148970163579
-            ],
-            [
-              36.435214488170836,
-              58.46896863291847
-            ],
-            [
-              36.298802989560016,
-              58.36970399411295
-            ],
-            [
-              36.154061819957334,
-              58.27390641635359
-            ],
-            [
-              36.00135986118112,
-              58.18177763677752
-            ],
-            [
-              35.84107460727129,
-              58.093510265796304
-            ],
-            [
-              35.67359137220707,
-              58.009287573120886
-            ],
-            [
-              35.49930255194167,
-              57.92928329138878
-            ],
-            [
-              35.31860693821893,
-              57.85366143631714
-            ],
-            [
-              35.131909081432475,
-              57.78257614237917
-            ],
-            [
-              34.93961869963107,
-              57.716171513078045
-            ],
-            [
-              34.74215013066035,
-              57.65458148496663
-            ],
-            [
-              34.53992182435199,
-              57.59792970463602
-            ],
-            [
-              34.33335587162294,
-              57.54632941796743
-            ],
-            [
-              34.12287756732116,
-              57.499883371011826
-            ],
-            [
-              33.908915003648445,
-              57.45868372192954
-            ],
-            [
-              33.69189869099821,
-              57.42281196348581
-            ],
-            [
-              33.47226120306405,
-              57.392338855661016
-            ],
-            [
-              33.25043684309912,
-              57.367324367993064
-            ],
-            [
-              33.02686132823434,
-              57.34781763132609
-            ],
-            [
-              32.80197148879187,
-              57.33385689869446
-            ],
-            [
-              32.57620497955758,
-              57.32546951512269
-            ],
-            [
-              32.35,
-              57.32267189617331
-            ],
-            [
-              32.12379502044243,
-              57.32546951512269
-            ],
-            [
-              31.89802851120814,
-              57.33385689869446
-            ],
-            [
-              31.673138671765667,
-              57.34781763132609
-            ],
-            [
-              31.449563156900883,
-              57.367324367993064
-            ],
-            [
-              31.22773879693596,
-              57.392338855661016
-            ],
-            [
-              31.0081013090018,
-              57.42281196348581
-            ],
-            [
-              30.79108499635156,
-              57.45868372192954
-            ],
-            [
-              30.57712243267885,
-              57.499883371011826
-            ],
-            [
-              30.366644128377065,
-              57.54632941796743
-            ],
-            [
-              30.160078175648014,
-              57.59792970463602
-            ],
-            [
-              29.95784986933966,
-              57.65458148496663
-            ],
-            [
-              29.760381300368937,
-              57.716171513078045
-            ],
-            [
-              29.568090918567535,
-              57.78257614237917
-            ],
-            [
-              29.381393061781083,
-              57.85366143631714
-            ],
-            [
-              29.200697448058342,
-              57.92928329138878
-            ],
-            [
-              29.026408627792936,
-              58.009287573120886
-            ],
-            [
-              28.858925392728718,
-              58.093510265796304
-            ],
-            [
-              28.698640138818885,
-              58.18177763677752
-            ],
-            [
-              28.545938180042683,
-              58.27390641635359
-            ],
-            [
-              28.401197010439997,
-              58.36970399411295
-            ],
-            [
-              28.264785511829174,
-              58.46896863291847
-            ],
-            [
-              28.13706310493476,
-              58.57148970163579
-            ],
-            [
-              28.018378841977732,
-              58.677047927835396
-            ],
-            [
-              27.909070439177775,
-              58.785415671755366
-            ],
-            [
-              27.80946324809401,
-              58.896357222870016
-            ],
-            [
-              27.719869165294032,
-              59.00962912046077
-            ],
-            [
-              27.640585480499198,
-              59.12498049962463
-            ],
-            [
-              27.571893664111414,
-              59.242153464180284
-            ],
-            [
-              27.51405809589038,
-              59.36088348794162
-            ],
-            [
-              27.46732473752239,
-              59.48089984581624
-            ],
-            [
-              27.43191975290457,
-              59.601926076151855
-            ],
-            [
-              27.408048081161535,
-              59.723680475692966
-            ],
-            [
-              27.39589196871038,
-              59.845876628417244
-            ],
-            [
-              27.39560946808794,
-              59.968223969396625
-            ],
-            [
-              27.407332912740227,
-              60.09042838466434
-            ],
-            [
-              27.431167378531736,
-              60.21219284786626
-            ],
-            [
-              27.467189144341486,
-              60.33321809422766
-            ],
-            [
-              27.515444165747354,
-              60.45320333207439
-            ],
-            [
-              27.575946577428137,
-              60.57184699180709
-            ],
-            [
-              27.64867724149776,
-              60.688847511839796
-            ],
-            [
-              27.733582360484295,
-              60.80390416057752
-            ],
-            [
-              27.830572175030873,
-              60.91671789302673
-            ],
-            [
-              27.93951976757491,
-              61.02699224010646
-            ],
-            [
-              28.06025999419896,
-              61.134434228164636
-            ],
-            [
-              28.19258856748708,
-              61.23875532560843
-            ],
-            [
-              28.336261313504874,
-              61.33967241293696
-            ],
-            [
-              28.49099362589733,
-              61.43690877183145
-            ],
-            [
-              28.656460139513214,
-              61.53019508832068
-            ],
-            [
-              28.83229464487846,
-              61.619270464415486
-            ],
-            [
-              29.018090263217037,
-              61.70388343200584
-            ],
-            [
-              29.213399899539926,
-              61.78379296225805
-            ],
-            [
-              29.417736988582863,
-              61.85876946325083
-            ],
-            [
-              29.630576545087255,
-              61.92859575816716
-            ],
-            [
-              29.851356526116522,
-              61.99306803602907
-            ],
-            [
-              30.079479508836023,
-              62.05199676674143
-            ],
-            [
-              30.31431468253196,
-              62.10520757211172
-            ],
-            [
-              30.555200148696343,
-              62.15254204454836
-            ],
-            [
-              30.80144551787255,
-              62.19385850531855
-            ],
-            [
-              31.052334786766423,
-              62.22903269457247
-            ],
-            [
-              31.307129474016495,
-              62.25795838581823
-            ],
-            [
-              31.56507198812982,
-              62.280547918152784
-            ],
-            [
-              31.825389196568697,
-              62.2967326403167
-            ],
-            [
-              32.08729616095801,
-              62.30646326152795
-            ],
-            [
-              32.35,
-              62.309710105048765
-            ],
-            [
-              32.612703839042,
-              62.30646326152795
-            ],
-            [
-              32.87461080343131,
-              62.2967326403167
-            ],
-            [
-              33.13492801187019,
-              62.280547918152784
-            ],
-            [
-              33.39287052598351,
-              62.25795838581823
-            ],
-            [
-              33.64766521323359,
-              62.22903269457247
-            ],
-            [
-              33.89855448212746,
-              62.19385850531855
-            ],
-            [
-              34.14479985130367,
-              62.152542044548376
-            ],
-            [
-              34.385685317468045,
-              62.10520757211172
-            ],
-            [
-              34.62052049116399,
-              62.05199676674143
-            ],
-            [
-              34.84864347388348,
-              61.99306803602907
-            ],
-            [
-              35.06942345491275,
-              61.92859575816716
-            ],
-            [
-              35.28226301141714,
-              61.85876946325083
-            ],
-            [
-              35.48660010046007,
-              61.78379296225805
-            ],
-            [
-              35.68190973678296,
-              61.70388343200584
-            ],
-            [
-              35.867705355121544,
-              61.619270464415486
-            ],
-            [
-              36.04353986048679,
-              61.53019508832068
-            ],
-            [
-              36.20900637410268,
-              61.43690877183145
-            ],
-            [
-              36.363738686495125,
-              61.33967241293696
-            ],
-            [
-              36.50741143251294,
-              61.23875532560843
-            ],
-            [
-              36.639740005801045,
-              61.134434228164636
-            ],
-            [
-              36.7604802324251,
-              61.02699224010646
-            ],
-            [
-              36.86942782496913,
-              60.91671789302673
-            ],
-            [
-              36.96641763951572,
-              60.80390416057752
-            ],
-            [
-              37.05132275850224,
-              60.688847511839796
-            ],
-            [
-              37.12405342257187,
-              60.57184699180709
-            ],
-            [
-              37.184555834252656,
-              60.45320333207439
-            ],
-            [
-              37.23281085565852,
-              60.33321809422766
-            ],
-            [
-              37.26883262146828,
-              60.21219284786626
-            ],
-            [
-              37.29266708725979,
-              60.09042838466434
-            ],
-            [
-              37.30439053191207,
-              59.968223969396625
-            ],
-            [
-              37.30410803128963,
-              59.845876628417244
-            ],
-            [
-              37.29195191883847,
-              59.723680475692966
-            ]
-          ]
-        ]
-      },
-      "properties": {
         "title": "U1749/26 for None",
         "text": "From: 2026-12-11 00:00:00+00:00\nTo: 2027-03-09 23:59:00+00:00\n\nGORKA DME GNB 114.1 MHZ Operation ON AZM 261 DEG\n\nUP TO DIST 21.3 KM AT FL200 (6100M)."
       }
@@ -47998,20 +47998,6 @@
         ]
       },
       "properties": {
-        "title": "U1323/26A06 for None",
-        "text": "From: 2026-10-25 00:00:00+00:00\nTo: 2027-03-27 23:59:00+00:00\n\nFLT RTE Within ROSTOV-NA-DONU (URRV) FIR AND SAMARA (UWWW) FIR\n\nESTABLISHED FOR ACFT WHICH CARRY OUT BOTH SKED AND NON-SKED FLT\n\n(EXCEPT GENERAL AVIATION FLT) TO URKK Aerodrome FROM 0500 TO 2000 UTC\n\nWITHOUT POSSIBILITY OF FURTHER EXTENSION OF TIME PERIOD (WO\n\nENTERING FIR AKTOBE (UATT)):\n\n1. ONLY FLW RTE SHALL BE USED FOR ARR TO URKK Aerodrome:\n\n- ABAGI-B105 NIMTA (FM ABAGI TO NIMTA TFC UNIDIRECTIONAL, CRUISING\n\nLVL ODD BTN FL135-540)-B105 NATIT-DCT MOLED (FM NIMTA TO MOLED TFC\n\nUNIDIRECTIONAL, CRUISING LVL EVEN BTN FL100-540)-N50 LIDUS-G242\n\nZELENGA NDB (ZG)-DCT ITAKA (FM MOLED TO ITAKA CRUISING LVL EVEN BTN\n\nFL330-530)-DCT OBBUD-DCT AMKOL-DCT GOTIK-DCT MEMZA-DCT VENFO-DCT\n\nPROZR (FM ITAKA TO PROZR CRUISING LVL EVEN BTN FL240-400)-DCT\n\nUZMEG-DCT MOBIT (FM PROZR TO MOBIT CRUISING LVL EVEN BTN FL100-400)\n\n-B949 DZHUBGA NDB (DV) (FM MOBIT TO DZHUBGA NDB (DV) (CRUISING LVL\n\nEVEN BTN FL100-300)-B949 SMOLENSKAYA NDB (SM) (FM DZHUBGA NDB (DV)\n\nTO SMOLENSKAYA NDB (SM) CRUISING LVL EVEN BTN FL080-300)."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          44.0,
-          47.0
-        ]
-      },
-      "properties": {
         "title": "U1323/26B06 for None",
         "text": "From: 2026-10-25 00:00:00+00:00\nTo: 2027-03-27 23:59:00+00:00\n\n- ABNOT-P135 UROBO-R807 MOLED (FM ABNOT TO MOLED CRUISING LVL EVEN\n\nBTN FL070-530)-N50 LIDUS-G242 ZELENGA NDB (ZG)-DCT ITAKA (FM MOLED\n\nTO ITAKA CRUISING LVL EVEN BTN FL330-530)-DCT OBBUD-DCT AMKOL-DCT\n\nGOTIK-DCT MEMZA-DCT VENFO-DCT PROZR (FM ITAKA TO PROZR CRUISING LVL\n\nEVEN BTN FL240-400)-DCT UZMEG-DCT MOBIT (FM PROZR TO MOBIT CRUISING\n\nLVL EVEN BTN FL100-400)-B949 DZHUBGA NDB (DV) (FM MOBIT TO DZHUBGA\n\nNDB (DV) CRUISING LVL EVEN BTN FL100-300)-B949 SMOLENSKAYA NDB (SM)\n\n(FM DZHUBGA NDB (DV) TO SMOLENSKAYA NDB (SM) CRUISING LVL EVEN BTN\n\nFL080-300).\n\n2. ONLY FLW RTE SHALL BE USED FOR DEP FROM URKK Aerodrome:\n\n- SMOLENSKAYA NDB (SM)-B950 SIBAN (FM SMOLENSKAYA NDB (SM) TO SIBAN\n\nCRUISING LVL ODD BTN FL110-250)-B950 AGOY NDB (AG) (FM SIBAN TO\n\nAGOY NDB (AG) CRUISING LVL ODD BTN FL130-350)-B549 LAZAREVSKOE NDB\n\n(LA) (FM AGOY NDB (AG) TO LAZAREVSKOE NDB (LA) CRUISING LVL ODD BTN\n\nFL150-350)-B549 IPVIR-B549 IRGID (FM LAZAREVSKOE"
       }
@@ -48070,6 +48056,20 @@
       "properties": {
         "title": "U1323/26F06 for None",
         "text": "From: 2026-10-25 00:00:00+00:00\nTo: 2027-03-27 23:59:00+00:00\n\nFL110-250)-B950 AGOY NDB (AG) (FM SIBAN TO AGOY NDB (AG) CRUISING\n\nLVL ODD Within FL130-350)-B549 LAZAREVSKOE NDB (LA) (FM AGOY NDB (AG)\n\nTO LAZAREVSKOE NDB (LA) CRUISING LVL ODD Within FL150-350)-B549 IPVIR-\n\nB549 IRGID (FM LAZAREVSKOE NDB (LA) TO IRGID CRUISING LVL ODD Within\n\nFL150-370)-A944 GUBOR-G487 ERSAR-B491 BISNA.\n\n7. ENSURE PLANNING AND USAGE:\n\n- OVERFLY CRP UZMEG Within PERIOD 0500-1930 UTC FOR ARR TO URKK Aerodrome.\n\n- OVERFLY CRP IPVIR Within PERIOD 0530-2000 UTC FOR DEP FROM URKK Aerodrome.\n\n8. DRG EXTENDED TIME PERIOD ADDITIONAL FLT SHALL NOT BE PLANNED."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0,
+          47.0
+        ]
+      },
+      "properties": {
+        "title": "U1323/26A06 for None",
+        "text": "From: 2026-10-25 00:00:00+00:00\nTo: 2027-03-27 23:59:00+00:00\n\nFLT RTE Within ROSTOV-NA-DONU (URRV) FIR AND SAMARA (UWWW) FIR\n\nESTABLISHED FOR ACFT WHICH CARRY OUT BOTH SKED AND NON-SKED FLT\n\n(EXCEPT GENERAL AVIATION FLT) TO URKK Aerodrome FROM 0500 TO 2000 UTC\n\nWITHOUT POSSIBILITY OF FURTHER EXTENSION OF TIME PERIOD (WO\n\nENTERING FIR AKTOBE (UATT)):\n\n1. ONLY FLW RTE SHALL BE USED FOR ARR TO URKK Aerodrome:\n\n- ABAGI-B105 NIMTA (FM ABAGI TO NIMTA TFC UNIDIRECTIONAL, CRUISING\n\nLVL ODD BTN FL135-540)-B105 NATIT-DCT MOLED (FM NIMTA TO MOLED TFC\n\nUNIDIRECTIONAL, CRUISING LVL EVEN BTN FL100-540)-N50 LIDUS-G242\n\nZELENGA NDB (ZG)-DCT ITAKA (FM MOLED TO ITAKA CRUISING LVL EVEN BTN\n\nFL330-530)-DCT OBBUD-DCT AMKOL-DCT GOTIK-DCT MEMZA-DCT VENFO-DCT\n\nPROZR (FM ITAKA TO PROZR CRUISING LVL EVEN BTN FL240-400)-DCT\n\nUZMEG-DCT MOBIT (FM PROZR TO MOBIT CRUISING LVL EVEN BTN FL100-400)\n\n-B949 DZHUBGA NDB (DV) (FM MOBIT TO DZHUBGA NDB (DV) (CRUISING LVL\n\nEVEN BTN FL100-300)-B949 SMOLENSKAYA NDB (SM) (FM DZHUBGA NDB (DV)\n\nTO SMOLENSKAYA NDB (SM) CRUISING LVL EVEN BTN FL080-300)."
       }
     },
     {
@@ -64665,6 +64665,20 @@
         ]
       },
       "properties": {
+        "title": "U1599/26F06 for None",
+        "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nCRUISING LVL EVEN FL290-430).\n\n- NATIT (RIGHT TURN) - DCT SOLODNIKI NDB (SL) - N50 LIDUS - G242\n\nZELENGA NDB (ZG) - DCT ITAKA (FM 475328N 0453958E TO ITAKA CRUISING\n\nLVL EVEN FL330-530) - DCT KUDAS (FM ITAKA TO KUDAS CRUISING LVL\n\nEVEN FL290-430) - N72 BISNA (FM KUDAS TO BISNA CRUISING LVL ODD\n\nFL210-530).\n\n2.5. TO UBBB Aerodrome:\n\n- NATIT (RIGHT TURN) - DCT SOLODNIKI NDB (SL) - N50 LIDUS - G242\n\nZELENGA NDB (ZG) - DCT ITAKA (FM 475328N 0453958E TO ITAKA CRUISING\n\nLVL EVEN FL330-530) - DCT KUDAS (FM ITAKA TO KUDAS CRUISING LVL\n\nEVEN FL290-430) - N72 BISNA (FM KUDAS TO BISNA CRUISING LVL ODD\n\nFL210-530)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.0,
+          46.0
+        ]
+      },
+      "properties": {
         "title": "U1599/26A06 for None",
         "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nATS RTE ESTABLISHED Within ROSTOV-NA-DONU FIR (URRV) FOR FLT OPS TO\n\nURWW Aerodrome FROM URSS Aerodrome, URMM Aerodrome, UDYZ Aerodrome, LTAI Aerodrome, OMDB Aerodrome, UBBB Aerodrome\n\nAND VICE VERSA:\n\n1. DESIGNATED RTE FOR ARR TO URWW Aerodrome:\n\n1.1. FROM URSS AND LTAI Aerodrome:\n\n- ERSAR - DCT BEMES - DCT VULFI - DCT TUVGI (FROM ERSAR TO TUVGI\n\nCRUISING LVL ODD Within FL290-FL530) - DCT EVZUN - DCT ZIZAR - DCT\n\nVAZLU - DCT UZZID (FROM TUVGI TO UZZID TFC UNIDIRECTIONAL, CRUISING\n\nLVL ODD Within FL330-FL530) - DCT NOKLI (FROM UZZID TO NOKLI TFC\n\nUNIDIRECTIONAL, CRUISING LVL ODD Within FL150-FL530).\n\n1.2. FROM URMM Aerodrome:\n\n- URILU - R227 BEMES - DCT VULFI - DCT TUVGI (FROM ERSAR TO TUVGI\n\nCRUISING LVL ODD Within FL290-FL530) - DCT EVZUN - DCT ZIZAR - DCT\n\nVAZLU - DCT UZZID (FROM TUVGI TO UZZID TFC UNIDIRECTIONAL, CRUISING\n\nLVL ODD Within FL330-FL530) - DCT NOKLI (FROM UZZID TO NOKLI TFC\n\nUNIDIRECTIONAL, CRUISING LVL ODD Within FL150-FL530).\n\n1.3. FROM UDYZ Aerodrome AND LTAI Aerodrome:\n\n- LURIS - A955 PINMU - DCT KUDAS - DCT ITAKA (FROM LURIS TO ITAKA"
       }
@@ -64723,20 +64737,6 @@
       "properties": {
         "title": "U1599/26E06 for None",
         "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\n- NATIT (RIGHT TURN) - DCT SOLODNIKI NDB (SL) - N50 LIDUS-G242\n\nZELENGA NDB (ZG) - DCT ITAKA (FM 475328N 0453958E TO ITAKA CRUISING\n\nLVL EVEN FL330-530) - DCT KUDAS - DCT PINMU - A955 LURIS (FM ITAKA\n\nTO LURIS CRUISING LVL EVEN FL290-430).\n\n- NATIT (RIGHT TURN) - DCT SOLODNIKI NDB (SL) - N50 LIDUS - G242\n\nZELENGA NDB (ZG) - DCT ITAKA (FM 475328N 0453958E TO ITAKA CRUISING\n\nLVL EVEN FL330-530) - DCT KUDAS - DCT PINMU - B477 KUFAN (FM ITAKA\n\nTO KUFAN CRUISING LVL EVEN FL290-430).\n\n2.4. TO OMDB Aerodrome:\n\n- NATIT (RIGHT TURN) - DCT SOLODNIKI NDB (SL) - N50 LIDUS - G242\n\nZELENGA NDB (ZG) - DCT ITAKA (FM 475328N 0453958E TO ITAKA CRUISING\n\nLVL EVEN FL330-530) - DCT KUDAS - DCT PINMU - A955 LURIS (FM ITAKA\n\nTO LURIS CRUISING LVL EVEN FL290-430).\n\n- NATIT (RIGHT TURN) - DCT SOLODNIKI NDB (SL) - N50 LIDUS -\n\nG242 ZELENGA NDB (ZG) - DCT ITAKA (FM 475328N 0453958E TO ITAKA\n\nCRUISING LVL EVEN FL330-530) - DCT KUDAS - DCT PINMU - B477 KUFAN\n\n(FM ITAKA TO KUFAN"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          43.0,
-          46.0
-        ]
-      },
-      "properties": {
-        "title": "U1599/26F06 for None",
-        "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nCRUISING LVL EVEN FL290-430).\n\n- NATIT (RIGHT TURN) - DCT SOLODNIKI NDB (SL) - N50 LIDUS - G242\n\nZELENGA NDB (ZG) - DCT ITAKA (FM 475328N 0453958E TO ITAKA CRUISING\n\nLVL EVEN FL330-530) - DCT KUDAS (FM ITAKA TO KUDAS CRUISING LVL\n\nEVEN FL290-430) - N72 BISNA (FM KUDAS TO BISNA CRUISING LVL ODD\n\nFL210-530).\n\n2.5. TO UBBB Aerodrome:\n\n- NATIT (RIGHT TURN) - DCT SOLODNIKI NDB (SL) - N50 LIDUS - G242\n\nZELENGA NDB (ZG) - DCT ITAKA (FM 475328N 0453958E TO ITAKA CRUISING\n\nLVL EVEN FL330-530) - DCT KUDAS (FM ITAKA TO KUDAS CRUISING LVL\n\nEVEN FL290-430) - N72 BISNA (FM KUDAS TO BISNA CRUISING LVL ODD\n\nFL210-530)."
       }
     },
     {
@@ -65001,6 +65001,20 @@
         ]
       },
       "properties": {
+        "title": "U1607/26A04 for None",
+        "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nFLW FLT ROUTES ESTABLISHED Within ROSTOV-NA-DONU FIR (URRV) AND SAMARA\n\nFIR (UWWW) FOR SKED TFC TO/FROM URKG Aerodrome (WO OPERATING IN AKTOBE\n\nFIR (UATT)):\n\n1. ATS RTE FOR ARR TO URKG Aerodrome:\n\n- ABAGI-B105 NIMTA (FROM ABAGI TO NIMTA UNIDIRECTIONAL, CRUISING\n\nLVL ODD FL135-540)-B105 NATIT-DCT MOLED (FROM NIMTA TO MOLED\n\nUNIDIRECTIONAL, CRUISING LVL EVEN FL100-540)-N50 LIDUS-G242 ZELENGA\n\nNDB (ZG)-DCT ITAKA (FROM MOLED TO ITAKA CRUISING LVL EVEN FL330-\n\n530)-DCT OBBUD-DCT AMKOL-DCT GOTIK-DCT MEMZA-DCT VENFO-DCT PROZR\n\n(FROM ITAKA TO PROZR CRUISING LVL EVEN FL240-400)-DCT ONMUG-DCT\n\nBARKI (FROM PROZR TO BAKRI CRUISING LVL EVEN FL100-400)-A277 LIMAS\n\n(FROM BAKRI TO LIMAS CRUISING LVL EVEN FL070-150).\n\n- OKMID-T778 TERDI-P165 DAFOS-P135 KRASNOARMEYSK NDB (KR)-P135\n\n  ABNOT.\n\n- ABNOT-P135 UROBO-R807 MOLED (FROM ABNOT TO MOLED CRUISING LVL\n\n  EVEN BTN FL070-530)-N50 LIDUS-G242"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0,
+          47.0
+        ]
+      },
+      "properties": {
         "title": "U1607/26B04 for None",
         "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nZELENGA NDB (ZG)-DCT ITAKA (FROM MOLED TO ITAKA CRUISING LVL EVEN\n\n  FL330-530)-DCT OBBUD-DCT AMKOL-DCT GOTIK-DCT MEMZA-DCT VENFO-\n\n  DCT PROZR (FROM ITAKA TO PROZR CRUISING LVL EVEN FL240-400)-\n\n  DCT ONMUG-DCT BAKRI (FROM PROZR TO BAKRI CRUISING LVL EVEN\n\n  FL100-400)-A277 LIMAS (FROM BAKRI TO LIMAS CRUISING LVL EVEN\n\n  FL070-150).\n\n2. ATS RTE FOR DEP FROM URKG Aerodrome:\n\n- KUTON-DCT LAZAREVSKOE NDB (LA) (FROM KUTON TO LAZAREVSKOE NDB\n\n (LA) CRUISING LVL ODD FL070-350)-B549 IPVIR-B549 IRGID (FROM\n\n LAZAREVSKOE NDB (LA) TO IRGID CRUISING LVL ODD FL140-400)-A944\n\n GUBOR G487 ERSAR-DCT BEMES-DCT VULFI-DCT TUVGI (FROM ERSAR TO\n\n TUVGI CRUISING LVL ODD FL290-530)-DCT EVZUN-DCT ZIZAR-DCT VAZLU\n\n -DCT UZZID (FROM TUVGI TO UZZID UNIDIRECTIONAL, CRUISING LVL ODD\n\n FL330-530)-\n\n  DCT NOKLI-N72 TUSAB (FROM UZZID TO TUSAB UNIDIRECTIONAL,\n\n  CRUISING LVL ODD BTN FL090-530)-N72 VOLGOGRAD/GUMRAK VORDME (WGD)\n\n  (FROM TUSAB TO"
       }
@@ -65031,20 +65045,6 @@
       "properties": {
         "title": "U1607/26D04 for None",
         "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\n4. ENSURE PLANNING AND USAGE:\n\n- OVERFLY CRP ONMUG Within PERIOD 0530-1630 UTC FOR ARR TO URKG Aerodrome.\n\n- OVERFLY CRP IPVIR Within PERIOD 0600-1700 UTC FOR DEP FROM URKG Aerodrome."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          44.0,
-          47.0
-        ]
-      },
-      "properties": {
-        "title": "U1607/26A04 for None",
-        "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nFLW FLT ROUTES ESTABLISHED Within ROSTOV-NA-DONU FIR (URRV) AND SAMARA\n\nFIR (UWWW) FOR SKED TFC TO/FROM URKG Aerodrome (WO OPERATING IN AKTOBE\n\nFIR (UATT)):\n\n1. ATS RTE FOR ARR TO URKG Aerodrome:\n\n- ABAGI-B105 NIMTA (FROM ABAGI TO NIMTA UNIDIRECTIONAL, CRUISING\n\nLVL ODD FL135-540)-B105 NATIT-DCT MOLED (FROM NIMTA TO MOLED\n\nUNIDIRECTIONAL, CRUISING LVL EVEN FL100-540)-N50 LIDUS-G242 ZELENGA\n\nNDB (ZG)-DCT ITAKA (FROM MOLED TO ITAKA CRUISING LVL EVEN FL330-\n\n530)-DCT OBBUD-DCT AMKOL-DCT GOTIK-DCT MEMZA-DCT VENFO-DCT PROZR\n\n(FROM ITAKA TO PROZR CRUISING LVL EVEN FL240-400)-DCT ONMUG-DCT\n\nBARKI (FROM PROZR TO BAKRI CRUISING LVL EVEN FL100-400)-A277 LIMAS\n\n(FROM BAKRI TO LIMAS CRUISING LVL EVEN FL070-150).\n\n- OKMID-T778 TERDI-P165 DAFOS-P135 KRASNOARMEYSK NDB (KR)-P135\n\n  ABNOT.\n\n- ABNOT-P135 UROBO-R807 MOLED (FROM ABNOT TO MOLED CRUISING LVL\n\n  EVEN BTN FL070-530)-N50 LIDUS-G242"
       }
     },
     {
@@ -65115,536 +65115,6 @@
       "properties": {
         "title": "U1608/26E05 for None",
         "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\n3. PROVIDE PLANNING AND THE USE:\n\n- OVERFLIGHT CRP IKZAL BETWEEN 0600-1535 UTC FOR ARR TO URWI Aerodrome,\n\n- OVERFLIGHT CRP ZUZGU BETWEEN 0615-1545 UTC WHEN DEP FROM URWI Aerodrome."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              43.60101452578507,
-              47.44076789849617
-            ],
-            [
-              43.5880597498828,
-              47.318480936328605
-            ],
-            [
-              43.56638463801878,
-              47.19676646207929
-            ],
-            [
-              43.53609975710981,
-              47.075912256606664
-            ],
-            [
-              43.497333985193954,
-              46.95620217245399
-            ],
-            [
-              43.45023372562123,
-              46.8379155450188
-            ],
-            [
-              43.39496211839544,
-              46.72132662877551
-            ],
-            [
-              43.331698252923466,
-              46.60670405846612
-            ],
-            [
-              43.260636385895964,
-              46.49431033506858
-            ],
-            [
-              43.181985167509986,
-              46.38440133626324
-            ],
-            [
-              43.09596687875349,
-              46.27722585104709
-            ],
-            [
-              43.00281668200807,
-              46.17302513808908
-            ],
-            [
-              42.90278188679303,
-              46.072032507378154
-            ],
-            [
-              42.79612123207143,
-              45.974472924686125
-            ],
-            [
-              42.68310418616881,
-              45.88056263835006
-            ],
-            [
-              42.564010265018645,
-              45.7905088278698
-            ],
-            [
-              42.43912836914357,
-              45.70450927381733
-            ],
-            [
-              42.308756139508034,
-              45.622752048561566
-            ],
-            [
-              42.173199332135425,
-              45.54541522732575
-            ],
-            [
-              42.03277121116806,
-              45.47266661911316
-            ],
-            [
-              41.88779195986084,
-              45.40466351705862
-            ],
-            [
-              41.738588108837256,
-              45.34155246778923
-            ],
-            [
-              41.585491980796114,
-              45.28346905940422
-            ],
-            [
-              41.428841150738506,
-              45.23053772771408
-            ],
-            [
-              41.268977920684165,
-              45.18287158040792
-            ],
-            [
-              41.10624880776221,
-              45.14057223884933
-            ],
-            [
-              40.941004044491905,
-              45.10372969723123
-            ],
-            [
-              40.773597090012316,
-              45.07242219885063
-            ],
-            [
-              40.60438415097408,
-              45.04671612929455
-            ],
-            [
-              40.43372371076967,
-              45.02666592635755
-            ],
-            [
-              40.261976065750375,
-              45.012314006540414
-            ],
-            [
-              40.089502867055884,
-              45.003690708007866
-            ],
-            [
-              39.9166666666667,
-              45.000814249911095
-            ],
-            [
-              39.74383046627751,
-              45.003690708007866
-            ],
-            [
-              39.57135726758302,
-              45.012314006540414
-            ],
-            [
-              39.39960962256373,
-              45.02666592635755
-            ],
-            [
-              39.22894918235932,
-              45.04671612929455
-            ],
-            [
-              39.05973624332108,
-              45.07242219885063
-            ],
-            [
-              38.89232928884149,
-              45.10372969723123
-            ],
-            [
-              38.727084525571186,
-              45.14057223884933
-            ],
-            [
-              38.56435541264923,
-              45.18287158040792
-            ],
-            [
-              38.40449218259489,
-              45.23053772771408
-            ],
-            [
-              38.24784135253728,
-              45.28346905940422
-            ],
-            [
-              38.09474522449614,
-              45.34155246778923
-            ],
-            [
-              37.94554137347256,
-              45.40466351705862
-            ],
-            [
-              37.80056212216534,
-              45.47266661911316
-            ],
-            [
-              37.66013400119797,
-              45.54541522732575
-            ],
-            [
-              37.524577193825365,
-              45.622752048561566
-            ],
-            [
-              37.39420496418983,
-              45.70450927381733
-            ],
-            [
-              37.26932306831475,
-              45.7905088278698
-            ],
-            [
-              37.15022914716458,
-              45.88056263835006
-            ],
-            [
-              37.037212101261964,
-              45.97447292468613
-            ],
-            [
-              36.93055144654037,
-              46.07203250737815
-            ],
-            [
-              36.83051665132535,
-              46.17302513808909
-            ],
-            [
-              36.73736645457991,
-              46.277225851047085
-            ],
-            [
-              36.651348165823414,
-              46.38440133626324
-            ],
-            [
-              36.572696947437436,
-              46.494310335068576
-            ],
-            [
-              36.501635080409926,
-              46.60670405846612
-            ],
-            [
-              36.43837121493795,
-              46.72132662877551
-            ],
-            [
-              36.38309960771217,
-              46.8379155450188
-            ],
-            [
-              36.335999348139445,
-              46.95620217245399
-            ],
-            [
-              36.29723357622358,
-              47.075912256606664
-            ],
-            [
-              36.26694869531461,
-              47.19676646207929
-            ],
-            [
-              36.2452735834506,
-              47.318480936328605
-            ],
-            [
-              36.232318807548324,
-              47.44076789849617
-            ],
-            [
-              36.22817584524378,
-              47.563336253250505
-            ],
-            [
-              36.232916319733135,
-              47.68589222945494
-            ],
-            [
-              36.24659125351159,
-              47.808140043307915
-            ],
-            [
-              36.26923034744042,
-              47.929782585416106
-            ],
-            [
-              36.300841292081856,
-              48.0505221310523
-            ],
-            [
-              36.341409118713635,
-              48.17006107262119
-            ],
-            [
-              36.39089559785793,
-              48.288102673108426
-            ],
-            [
-              36.44923869351815,
-              48.4043518390223
-            ],
-            [
-              36.516352081597596,
-              48.51851591105477
-            ],
-            [
-              36.59212474116099,
-              48.63030547039444
-            ],
-            [
-              36.6764206272793,
-              48.73943515831761
-            ],
-            [
-              36.76907843415498,
-              48.84562450637355
-            ],
-            [
-              36.869911457047145,
-              48.94859877416652
-            ],
-            [
-              36.978707561190994,
-              49.04808979142883
-            ],
-            [
-              37.09522926542614,
-              49.14383680077895
-            ],
-            [
-              37.21921394760494,
-              49.23558729727484
-            ],
-            [
-              37.35037417804435,
-              49.32309786060958
-            ],
-            [
-              37.4883981863105,
-              49.40613497556255
-            ],
-            [
-              37.63295046549189,
-              49.484475836119586
-            ],
-            [
-              37.78367251683029,
-              49.55790912851773
-            ],
-            [
-              37.94018373615617,
-              49.62623578835946
-            ],
-            [
-              38.102082442031296,
-              49.68926972688347
-            ],
-            [
-              38.26894704386256,
-              49.74683852147938
-            ],
-            [
-              38.44033734654149,
-              49.798784065595775
-            ],
-            [
-              38.61579598641726,
-              49.844963173316536
-            ],
-            [
-              38.7948499916583,
-              49.885248134073485
-            ],
-            [
-              38.97701245833809,
-              49.91952721322094
-            ],
-            [
-              39.16178433192786,
-              49.94770509452084
-            ],
-            [
-              39.34865628233435,
-              49.96970326097149
-            ],
-            [
-              39.53711065921586,
-              49.98546031085465
-            ],
-            [
-              39.72662351308286,
-              49.99493220636829
-            ],
-            [
-              39.9166666666667,
-              49.99809245275016
-            ],
-            [
-              40.106709820250536,
-              49.99493220636829
-            ],
-            [
-              40.29622267411753,
-              49.98546031085465
-            ],
-            [
-              40.484677050999046,
-              49.9697032609715
-            ],
-            [
-              40.67154900140553,
-              49.94770509452084
-            ],
-            [
-              40.856320874995305,
-              49.919527213220945
-            ],
-            [
-              41.03848334167509,
-              49.88524813407348
-            ],
-            [
-              41.21753734691614,
-              49.844963173316536
-            ],
-            [
-              41.3929959867919,
-              49.798784065595775
-            ],
-            [
-              41.56438628947084,
-              49.74683852147938
-            ],
-            [
-              41.731250891302096,
-              49.68926972688347
-            ],
-            [
-              41.89314959717722,
-              49.626235788359466
-            ],
-            [
-              42.049660816503106,
-              49.55790912851774
-            ],
-            [
-              42.20038286784151,
-              49.48447583611958
-            ],
-            [
-              42.344935147022895,
-              49.40613497556255
-            ],
-            [
-              42.48295915528905,
-              49.323097860609586
-            ],
-            [
-              42.61411938572846,
-              49.23558729727484
-            ],
-            [
-              42.73810406790726,
-              49.14383680077895
-            ],
-            [
-              42.8546257721424,
-              49.04808979142883
-            ],
-            [
-              42.963421876286255,
-              48.94859877416652
-            ],
-            [
-              43.064254899178415,
-              48.84562450637355
-            ],
-            [
-              43.1569127060541,
-              48.739435158317605
-            ],
-            [
-              43.2412085921724,
-              48.63030547039443
-            ],
-            [
-              43.316981251735804,
-              48.51851591105477
-            ],
-            [
-              43.38409463981525,
-              48.404351839022304
-            ],
-            [
-              43.44243773547547,
-              48.288102673108426
-            ],
-            [
-              43.491924214619765,
-              48.17006107262119
-            ],
-            [
-              43.532492041251544,
-              48.050522131052304
-            ],
-            [
-              43.56410298589297,
-              47.9297825854161
-            ],
-            [
-              43.586742079821796,
-              47.80814004330791
-            ],
-            [
-              43.600417013600264,
-              47.68589222945494
-            ],
-            [
-              43.60515748808962,
-              47.56333625325051
-            ],
-            [
-              43.60101452578507,
-              47.44076789849617
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "title": "U1651/26 for None",
-        "text": "From: 2026-11-25 10:30:00+00:00\nTo: 2027-02-27 05:00:00+00:00\n\nROSTOV-NA-DONU/PLATOV DVORDME ROS 117.0MHZ Unserviceable."
       }
     },
     {
@@ -66731,6 +66201,34 @@
         ]
       },
       "properties": {
+        "title": "U1670/26E06 for None",
+        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nCRUISING LVL ODD FL290-430).\n\n- KUFAN DCT PIKAN (TFC UNIDIRECTIONAL, CRUISING LVL ODD Within\n\n  FL210-530).\n\n- MOTEG-B945 PINMU (MOTEG TO PINMU CRUISING LVL ODD Within FL090-530)\n\n  -DCT KUDAS-DCT ITAKA (PINMU TO ITAKA CRUISING LVL ODD Within FL290\n\n  -430).\n\n3. FPL AND ASSOCIATED MSG MUST BE SUBMITTED IN ADVANCE AND IN\n\n  FULL. IN ORDER TO PROVIDE SAFE AND ORGANIZED AIR TFC FLOW MAIN\n\n  AIR TRAFFIC MANAGEMENT CENTRE (MATMC) MAY IMPLEMENT TFC\n\n  REGULATIONS BY SUBMITTING SAM MSG WITH ASSIGNED Estimated TIME OVER\n\n  CRP FOR PLANNED FLT RTE.\n\n  ASSIGNED ESTIMATED TIME OVER CRP SPECIFIED IN SAM MSG ITEM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0,
+          47.0
+        ]
+      },
+      "properties": {
+        "title": "U1670/26F06 for None",
+        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\n18 AFTER ,,ETO/,, INDICATOR.\n\nUPON RECEIVING SAM MSG AIRLINES FLT OPS SER AND ATS IN Aerodrome OF\n\nDEP MUST TIMELY INFORM ACFT CREWS ABOUT REQUIREMENT TO\n\nADHERE TO ASSIGNED ESTIMATED TIME OVER CRP (ETO) Within 5 MIN."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0,
+          47.0
+        ]
+      },
+      "properties": {
         "title": "U1670/26A06 for None",
         "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\n1. FLT RTE ESTABLISHED Within ROSTOV-NA-DONU (URRV) AND SAMARA (UWWW)\n\nFOR TFC WO CROSSING AKTOBE FIR (UATT):\n\n- ABAGI B105 NIMTA (ABAGI TO NIMTA TFC UNIDIRECTIONAL, CRUISING\n\n  LVL ODD Within FL135-540)-B105 NATIT-DCT MOLED (NIMTA TO MOLED TFC\n\n  UNIDIRECTIONAL, CRUISING LVL EVEN Within FL100-540).\n\n- OKMID-T778 TERDI-P165 DAFOS-P135 KRASNOARMEYSK NDB (KR)-\n\n  P135 ABNOT.\n\n- ABNOT-P135 UROBO-R807 MOLED (ABNOT TO MOLED CRUISING LVL EVEN\n\n  Within FL070-530).\n\n- MOLED-N50 LIDUS-G242 BABUR (MOLED TO BABUR CRUISING LVL EVEN\n\n  Within FL330-530).\n\n- MOLED-N50 LIDUS-G242 ZELENGA NDB (ZG)-DCT ITAKA (MOLED TO ITAKA\n\n  CRUISING LVL EVEN Within FL330-530)-DCT OBBUD-DCT AMKOL-DCT GOTIK-\n\n  DCT MEMZA-DCT VENFO-DCT BINOL (ITAKA TO BINOL CRUISING LVL EVEN\n\n  Within FL180-530).\n\n- MOLED-N50 LIDUS-G242 ZELENGA NDB (ZG)-DCT ITAKA (MOLED TOITAKA\n\n  CRUISING LVL EVEN Within FL330-530)-DCT KUDAS (ITAKA TO KUDAS\n\n  CRUISING LVL EVEN Within FL290-430)-N72 BISNA (KUDAS TO BISNA"
       }
@@ -66782,27 +66280,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          44.0,
-          47.0
+          43.0,
+          46.0
         ]
       },
       "properties": {
-        "title": "U1670/26E06 for None",
-        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nCRUISING LVL ODD FL290-430).\n\n- KUFAN DCT PIKAN (TFC UNIDIRECTIONAL, CRUISING LVL ODD Within\n\n  FL210-530).\n\n- MOTEG-B945 PINMU (MOTEG TO PINMU CRUISING LVL ODD Within FL090-530)\n\n  -DCT KUDAS-DCT ITAKA (PINMU TO ITAKA CRUISING LVL ODD Within FL290\n\n  -430).\n\n3. FPL AND ASSOCIATED MSG MUST BE SUBMITTED IN ADVANCE AND IN\n\n  FULL. IN ORDER TO PROVIDE SAFE AND ORGANIZED AIR TFC FLOW MAIN\n\n  AIR TRAFFIC MANAGEMENT CENTRE (MATMC) MAY IMPLEMENT TFC\n\n  REGULATIONS BY SUBMITTING SAM MSG WITH ASSIGNED Estimated TIME OVER\n\n  CRP FOR PLANNED FLT RTE.\n\n  ASSIGNED ESTIMATED TIME OVER CRP SPECIFIED IN SAM MSG ITEM"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          44.0,
-          47.0
-        ]
-      },
-      "properties": {
-        "title": "U1670/26F06 for None",
-        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\n18 AFTER ,,ETO/,, INDICATOR.\n\nUPON RECEIVING SAM MSG AIRLINES FLT OPS SER AND ATS IN Aerodrome OF\n\nDEP MUST TIMELY INFORM ACFT CREWS ABOUT REQUIREMENT TO\n\nADHERE TO ASSIGNED ESTIMATED TIME OVER CRP (ETO) Within 5 MIN."
+        "title": "U1671/26C03 for None",
+        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nDCT EVZUN (FROM ZELENGA NDB (ZG) TO EVZUN CRUISING LVL ODD\n\nWithin FL210-FL530)-DCT ZIZAR-DCT VAZLU-DCT UZZID (FROM EVZUN TO UZZID\n\nTFC UNIDIRECTIONAL, CRUISING LVL ODD Within FL330-FL530)-DCT NOKLI-N72\n\nTUSAB (FROM UZZID TO TUSAB TFC UNIDIRECTIONAL, CRUISING LVL ODD\n\nWithin FL090-FL530)-R807 UROBO-P135 ABNOT (FROM TUSAB TO ABNOT TFC\n\nUNIDIRECTIONAL, CRUISING LVL ODD Within FL070-FL530).\n\n- ZELENGA NDB (ZG)-G242 TEREK-G242 BABUR (FROM TEREK TO BABUR\n\nCRUISING LEVEL EVEN Within FL180-530)."
       }
     },
     {
@@ -66831,20 +66315,6 @@
       "properties": {
         "title": "U1671/26B03 for None",
         "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nZELENGA NDB (ZG) CRUISING LVL EVEN Within FL210-FL530)-G242 TEREK\n\n(LEFT TURN WITH RADIUS NOT EXCEEDING 10KM)-DCT ZELENGA NDB (ZG)\n\n(Within FL050-FL530).\n\n2. THE ONLY RTE FOR DEP FROM URWA Aerodrome:\n\n- ZELENGA NDB (ZG)-G242 TEREK (LEFT TURN WITH RADIUS NOT EXCEEDING\n\n10KM)-DCT ZELENGA NDB (ZG) (Within FL050-FL530)-DCT EVZUN\n\n(FROM ZELENGA NDB (ZG) TO EVZUN CRUISING LVL ODD Within FL210-FL530)-\n\nDCT ZIZAR-DCT VAZLU-DCT UZZID (FROM EVZUN TO UZZID TFC\n\nUNIDIRECTIONAL, CRUISING LVL ODD Within FL330-FL530)-DCT NOKLI-N72\n\nTUSAB (FROM UZZID TO TUSAB TFC UNIDIRECTIONAL, CRUISING LVL ODD\n\nWithin FL090-FL530)-N72 VOLGOGRAD/GUMRAK VORDME (WGD) (FROM TUSAB\n\nTO VOLGOGRAD/GUMRAK VORDME (WGD) TFC UNIDIRECTIONAL, CRUISING LVL\n\nODD Within FL090-FL530)-G481 OBABI-DCT VUVNE-DCT GEKPA (FROM OBABI TO\n\nGEKPA TFC UNIDIRECTIONAL, CRUISING LVL ODD Within FL210-FL530).\n\n- ZELENGA NDB (ZG)-G242 TEREK (LEFT TURN WITH RADIUS NOT EXCEEDING\n\n10KM)-DCT ZELENGA NDB (ZG) (Within FL050-FL530)-"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          43.0,
-          46.0
-        ]
-      },
-      "properties": {
-        "title": "U1671/26C03 for None",
-        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nDCT EVZUN (FROM ZELENGA NDB (ZG) TO EVZUN CRUISING LVL ODD\n\nWithin FL210-FL530)-DCT ZIZAR-DCT VAZLU-DCT UZZID (FROM EVZUN TO UZZID\n\nTFC UNIDIRECTIONAL, CRUISING LVL ODD Within FL330-FL530)-DCT NOKLI-N72\n\nTUSAB (FROM UZZID TO TUSAB TFC UNIDIRECTIONAL, CRUISING LVL ODD\n\nWithin FL090-FL530)-R807 UROBO-P135 ABNOT (FROM TUSAB TO ABNOT TFC\n\nUNIDIRECTIONAL, CRUISING LVL ODD Within FL070-FL530).\n\n- ZELENGA NDB (ZG)-G242 TEREK-G242 BABUR (FROM TEREK TO BABUR\n\nCRUISING LEVEL EVEN Within FL180-530)."
       }
     },
     {
@@ -67850,6 +67320,536 @@
       "properties": {
         "title": "U1730/26D04 for None",
         "text": "From: 2026-12-09 06:35:00+00:00\nTo: 2026-12-18 00:45:00+00:00\n\nW70  ANAKA-AMEPU\n\nW79  AMEPU-ULKOT\n\nW87  DUBOS-LIDUS\n\nW93  RYAZANSKAYA NDB(XT)-KURAD\n\nKR379 TIVPO-IGZAR\n\nKR380 KANON-FITEZ\n\nKR382 VILFE-LIDTE\n\nKR383 ONFAS-IRFON\n\nKR384 OTVEK-LOZBO\n\nKR386 KANON-IPGUR\n\nKR387 BEPLU-TUGPI\n\nKR389 NETOT-INKIN\n\nKR391 ZUDME-OLFID\n\nKR392 TEKVE-TISNI\n\nKR702 TISNI-POSTO\n\nKR708 RONUM-OKTYABRSKIY NDB(FE)\n\nKR841 PILOK-APSOK\n\nKR843 GIKSU-PIMEN\n\nKR844 GIBRA-PEMIP\n\nKR845 ORTOG-ROKBU\n\nKR846 MIPMI-OTNUD."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.60101452578507,
+              47.44076789849617
+            ],
+            [
+              43.5880597498828,
+              47.318480936328605
+            ],
+            [
+              43.56638463801878,
+              47.19676646207929
+            ],
+            [
+              43.53609975710981,
+              47.075912256606664
+            ],
+            [
+              43.497333985193954,
+              46.95620217245399
+            ],
+            [
+              43.45023372562123,
+              46.8379155450188
+            ],
+            [
+              43.39496211839544,
+              46.72132662877551
+            ],
+            [
+              43.331698252923466,
+              46.60670405846612
+            ],
+            [
+              43.260636385895964,
+              46.49431033506858
+            ],
+            [
+              43.181985167509986,
+              46.38440133626324
+            ],
+            [
+              43.09596687875349,
+              46.27722585104709
+            ],
+            [
+              43.00281668200807,
+              46.17302513808908
+            ],
+            [
+              42.90278188679303,
+              46.072032507378154
+            ],
+            [
+              42.79612123207143,
+              45.974472924686125
+            ],
+            [
+              42.68310418616881,
+              45.88056263835006
+            ],
+            [
+              42.564010265018645,
+              45.7905088278698
+            ],
+            [
+              42.43912836914357,
+              45.70450927381733
+            ],
+            [
+              42.308756139508034,
+              45.622752048561566
+            ],
+            [
+              42.173199332135425,
+              45.54541522732575
+            ],
+            [
+              42.03277121116806,
+              45.47266661911316
+            ],
+            [
+              41.88779195986084,
+              45.40466351705862
+            ],
+            [
+              41.738588108837256,
+              45.34155246778923
+            ],
+            [
+              41.585491980796114,
+              45.28346905940422
+            ],
+            [
+              41.428841150738506,
+              45.23053772771408
+            ],
+            [
+              41.268977920684165,
+              45.18287158040792
+            ],
+            [
+              41.10624880776221,
+              45.14057223884933
+            ],
+            [
+              40.941004044491905,
+              45.10372969723123
+            ],
+            [
+              40.773597090012316,
+              45.07242219885063
+            ],
+            [
+              40.60438415097408,
+              45.04671612929455
+            ],
+            [
+              40.43372371076967,
+              45.02666592635755
+            ],
+            [
+              40.261976065750375,
+              45.012314006540414
+            ],
+            [
+              40.089502867055884,
+              45.003690708007866
+            ],
+            [
+              39.9166666666667,
+              45.000814249911095
+            ],
+            [
+              39.74383046627751,
+              45.003690708007866
+            ],
+            [
+              39.57135726758302,
+              45.012314006540414
+            ],
+            [
+              39.39960962256373,
+              45.02666592635755
+            ],
+            [
+              39.22894918235932,
+              45.04671612929455
+            ],
+            [
+              39.05973624332108,
+              45.07242219885063
+            ],
+            [
+              38.89232928884149,
+              45.10372969723123
+            ],
+            [
+              38.727084525571186,
+              45.14057223884933
+            ],
+            [
+              38.56435541264923,
+              45.18287158040792
+            ],
+            [
+              38.40449218259489,
+              45.23053772771408
+            ],
+            [
+              38.24784135253728,
+              45.28346905940422
+            ],
+            [
+              38.09474522449614,
+              45.34155246778923
+            ],
+            [
+              37.94554137347256,
+              45.40466351705862
+            ],
+            [
+              37.80056212216534,
+              45.47266661911316
+            ],
+            [
+              37.66013400119797,
+              45.54541522732575
+            ],
+            [
+              37.524577193825365,
+              45.622752048561566
+            ],
+            [
+              37.39420496418983,
+              45.70450927381733
+            ],
+            [
+              37.26932306831475,
+              45.7905088278698
+            ],
+            [
+              37.15022914716458,
+              45.88056263835006
+            ],
+            [
+              37.037212101261964,
+              45.97447292468613
+            ],
+            [
+              36.93055144654037,
+              46.07203250737815
+            ],
+            [
+              36.83051665132535,
+              46.17302513808909
+            ],
+            [
+              36.73736645457991,
+              46.277225851047085
+            ],
+            [
+              36.651348165823414,
+              46.38440133626324
+            ],
+            [
+              36.572696947437436,
+              46.494310335068576
+            ],
+            [
+              36.501635080409926,
+              46.60670405846612
+            ],
+            [
+              36.43837121493795,
+              46.72132662877551
+            ],
+            [
+              36.38309960771217,
+              46.8379155450188
+            ],
+            [
+              36.335999348139445,
+              46.95620217245399
+            ],
+            [
+              36.29723357622358,
+              47.075912256606664
+            ],
+            [
+              36.26694869531461,
+              47.19676646207929
+            ],
+            [
+              36.2452735834506,
+              47.318480936328605
+            ],
+            [
+              36.232318807548324,
+              47.44076789849617
+            ],
+            [
+              36.22817584524378,
+              47.563336253250505
+            ],
+            [
+              36.232916319733135,
+              47.68589222945494
+            ],
+            [
+              36.24659125351159,
+              47.808140043307915
+            ],
+            [
+              36.26923034744042,
+              47.929782585416106
+            ],
+            [
+              36.300841292081856,
+              48.0505221310523
+            ],
+            [
+              36.341409118713635,
+              48.17006107262119
+            ],
+            [
+              36.39089559785793,
+              48.288102673108426
+            ],
+            [
+              36.44923869351815,
+              48.4043518390223
+            ],
+            [
+              36.516352081597596,
+              48.51851591105477
+            ],
+            [
+              36.59212474116099,
+              48.63030547039444
+            ],
+            [
+              36.6764206272793,
+              48.73943515831761
+            ],
+            [
+              36.76907843415498,
+              48.84562450637355
+            ],
+            [
+              36.869911457047145,
+              48.94859877416652
+            ],
+            [
+              36.978707561190994,
+              49.04808979142883
+            ],
+            [
+              37.09522926542614,
+              49.14383680077895
+            ],
+            [
+              37.21921394760494,
+              49.23558729727484
+            ],
+            [
+              37.35037417804435,
+              49.32309786060958
+            ],
+            [
+              37.4883981863105,
+              49.40613497556255
+            ],
+            [
+              37.63295046549189,
+              49.484475836119586
+            ],
+            [
+              37.78367251683029,
+              49.55790912851773
+            ],
+            [
+              37.94018373615617,
+              49.62623578835946
+            ],
+            [
+              38.102082442031296,
+              49.68926972688347
+            ],
+            [
+              38.26894704386256,
+              49.74683852147938
+            ],
+            [
+              38.44033734654149,
+              49.798784065595775
+            ],
+            [
+              38.61579598641726,
+              49.844963173316536
+            ],
+            [
+              38.7948499916583,
+              49.885248134073485
+            ],
+            [
+              38.97701245833809,
+              49.91952721322094
+            ],
+            [
+              39.16178433192786,
+              49.94770509452084
+            ],
+            [
+              39.34865628233435,
+              49.96970326097149
+            ],
+            [
+              39.53711065921586,
+              49.98546031085465
+            ],
+            [
+              39.72662351308286,
+              49.99493220636829
+            ],
+            [
+              39.9166666666667,
+              49.99809245275016
+            ],
+            [
+              40.106709820250536,
+              49.99493220636829
+            ],
+            [
+              40.29622267411753,
+              49.98546031085465
+            ],
+            [
+              40.484677050999046,
+              49.9697032609715
+            ],
+            [
+              40.67154900140553,
+              49.94770509452084
+            ],
+            [
+              40.856320874995305,
+              49.919527213220945
+            ],
+            [
+              41.03848334167509,
+              49.88524813407348
+            ],
+            [
+              41.21753734691614,
+              49.844963173316536
+            ],
+            [
+              41.3929959867919,
+              49.798784065595775
+            ],
+            [
+              41.56438628947084,
+              49.74683852147938
+            ],
+            [
+              41.731250891302096,
+              49.68926972688347
+            ],
+            [
+              41.89314959717722,
+              49.626235788359466
+            ],
+            [
+              42.049660816503106,
+              49.55790912851774
+            ],
+            [
+              42.20038286784151,
+              49.48447583611958
+            ],
+            [
+              42.344935147022895,
+              49.40613497556255
+            ],
+            [
+              42.48295915528905,
+              49.323097860609586
+            ],
+            [
+              42.61411938572846,
+              49.23558729727484
+            ],
+            [
+              42.73810406790726,
+              49.14383680077895
+            ],
+            [
+              42.8546257721424,
+              49.04808979142883
+            ],
+            [
+              42.963421876286255,
+              48.94859877416652
+            ],
+            [
+              43.064254899178415,
+              48.84562450637355
+            ],
+            [
+              43.1569127060541,
+              48.739435158317605
+            ],
+            [
+              43.2412085921724,
+              48.63030547039443
+            ],
+            [
+              43.316981251735804,
+              48.51851591105477
+            ],
+            [
+              43.38409463981525,
+              48.404351839022304
+            ],
+            [
+              43.44243773547547,
+              48.288102673108426
+            ],
+            [
+              43.491924214619765,
+              48.17006107262119
+            ],
+            [
+              43.532492041251544,
+              48.050522131052304
+            ],
+            [
+              43.56410298589297,
+              47.9297825854161
+            ],
+            [
+              43.586742079821796,
+              47.80814004330791
+            ],
+            [
+              43.600417013600264,
+              47.68589222945494
+            ],
+            [
+              43.60515748808962,
+              47.56333625325051
+            ],
+            [
+              43.60101452578507,
+              47.44076789849617
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "title": "U1751/26 for None",
+        "text": "From: 2026-12-11 06:30:00+00:00\nTo: 2027-02-27 05:00:00+00:00\n\nROSTOV-NA-DONU/PLATOV DVORDME ROS 117.0MHZ:\n\nDVOR Operation WO LIMITATIONS,\n\nDME OPERATIONAL CHARACTERISTICS PROVIDED UP TO DIST 112KM."
       }
     },
     {
@@ -95834,6 +95834,20 @@
         ]
       },
       "properties": {
+        "title": "U1607/26A04 for None",
+        "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nFLW FLT ROUTES ESTABLISHED Within ROSTOV-NA-DONU FIR (URRV) AND SAMARA\n\nFIR (UWWW) FOR SKED TFC TO/FROM URKG Aerodrome (WO OPERATING IN AKTOBE\n\nFIR (UATT)):\n\n1. ATS RTE FOR ARR TO URKG Aerodrome:\n\n- ABAGI-B105 NIMTA (FROM ABAGI TO NIMTA UNIDIRECTIONAL, CRUISING\n\nLVL ODD FL135-540)-B105 NATIT-DCT MOLED (FROM NIMTA TO MOLED\n\nUNIDIRECTIONAL, CRUISING LVL EVEN FL100-540)-N50 LIDUS-G242 ZELENGA\n\nNDB (ZG)-DCT ITAKA (FROM MOLED TO ITAKA CRUISING LVL EVEN FL330-\n\n530)-DCT OBBUD-DCT AMKOL-DCT GOTIK-DCT MEMZA-DCT VENFO-DCT PROZR\n\n(FROM ITAKA TO PROZR CRUISING LVL EVEN FL240-400)-DCT ONMUG-DCT\n\nBARKI (FROM PROZR TO BAKRI CRUISING LVL EVEN FL100-400)-A277 LIMAS\n\n(FROM BAKRI TO LIMAS CRUISING LVL EVEN FL070-150).\n\n- OKMID-T778 TERDI-P165 DAFOS-P135 KRASNOARMEYSK NDB (KR)-P135\n\n  ABNOT.\n\n- ABNOT-P135 UROBO-R807 MOLED (FROM ABNOT TO MOLED CRUISING LVL\n\n  EVEN BTN FL070-530)-N50 LIDUS-G242"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0,
+          47.0
+        ]
+      },
+      "properties": {
         "title": "U1607/26B04 for None",
         "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nZELENGA NDB (ZG)-DCT ITAKA (FROM MOLED TO ITAKA CRUISING LVL EVEN\n\n  FL330-530)-DCT OBBUD-DCT AMKOL-DCT GOTIK-DCT MEMZA-DCT VENFO-\n\n  DCT PROZR (FROM ITAKA TO PROZR CRUISING LVL EVEN FL240-400)-\n\n  DCT ONMUG-DCT BAKRI (FROM PROZR TO BAKRI CRUISING LVL EVEN\n\n  FL100-400)-A277 LIMAS (FROM BAKRI TO LIMAS CRUISING LVL EVEN\n\n  FL070-150).\n\n2. ATS RTE FOR DEP FROM URKG Aerodrome:\n\n- KUTON-DCT LAZAREVSKOE NDB (LA) (FROM KUTON TO LAZAREVSKOE NDB\n\n (LA) CRUISING LVL ODD FL070-350)-B549 IPVIR-B549 IRGID (FROM\n\n LAZAREVSKOE NDB (LA) TO IRGID CRUISING LVL ODD FL140-400)-A944\n\n GUBOR G487 ERSAR-DCT BEMES-DCT VULFI-DCT TUVGI (FROM ERSAR TO\n\n TUVGI CRUISING LVL ODD FL290-530)-DCT EVZUN-DCT ZIZAR-DCT VAZLU\n\n -DCT UZZID (FROM TUVGI TO UZZID UNIDIRECTIONAL, CRUISING LVL ODD\n\n FL330-530)-\n\n  DCT NOKLI-N72 TUSAB (FROM UZZID TO TUSAB UNIDIRECTIONAL,\n\n  CRUISING LVL ODD BTN FL090-530)-N72 VOLGOGRAD/GUMRAK VORDME (WGD)\n\n  (FROM TUSAB TO"
       }
@@ -95864,20 +95878,6 @@
       "properties": {
         "title": "U1607/26D04 for None",
         "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\n4. ENSURE PLANNING AND USAGE:\n\n- OVERFLY CRP ONMUG Within PERIOD 0530-1630 UTC FOR ARR TO URKG Aerodrome.\n\n- OVERFLY CRP IPVIR Within PERIOD 0600-1700 UTC FOR DEP FROM URKG Aerodrome."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          44.0,
-          47.0
-        ]
-      },
-      "properties": {
-        "title": "U1607/26A04 for None",
-        "text": "From: 2026-11-26 00:00:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nFLW FLT ROUTES ESTABLISHED Within ROSTOV-NA-DONU FIR (URRV) AND SAMARA\n\nFIR (UWWW) FOR SKED TFC TO/FROM URKG Aerodrome (WO OPERATING IN AKTOBE\n\nFIR (UATT)):\n\n1. ATS RTE FOR ARR TO URKG Aerodrome:\n\n- ABAGI-B105 NIMTA (FROM ABAGI TO NIMTA UNIDIRECTIONAL, CRUISING\n\nLVL ODD FL135-540)-B105 NATIT-DCT MOLED (FROM NIMTA TO MOLED\n\nUNIDIRECTIONAL, CRUISING LVL EVEN FL100-540)-N50 LIDUS-G242 ZELENGA\n\nNDB (ZG)-DCT ITAKA (FROM MOLED TO ITAKA CRUISING LVL EVEN FL330-\n\n530)-DCT OBBUD-DCT AMKOL-DCT GOTIK-DCT MEMZA-DCT VENFO-DCT PROZR\n\n(FROM ITAKA TO PROZR CRUISING LVL EVEN FL240-400)-DCT ONMUG-DCT\n\nBARKI (FROM PROZR TO BAKRI CRUISING LVL EVEN FL100-400)-A277 LIMAS\n\n(FROM BAKRI TO LIMAS CRUISING LVL EVEN FL070-150).\n\n- OKMID-T778 TERDI-P165 DAFOS-P135 KRASNOARMEYSK NDB (KR)-P135\n\n  ABNOT.\n\n- ABNOT-P135 UROBO-R807 MOLED (FROM ABNOT TO MOLED CRUISING LVL\n\n  EVEN BTN FL070-530)-N50 LIDUS-G242"
       }
     },
     {
@@ -96490,6 +96490,34 @@
         ]
       },
       "properties": {
+        "title": "U1670/26E06 for None",
+        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nCRUISING LVL ODD FL290-430).\n\n- KUFAN DCT PIKAN (TFC UNIDIRECTIONAL, CRUISING LVL ODD Within\n\n  FL210-530).\n\n- MOTEG-B945 PINMU (MOTEG TO PINMU CRUISING LVL ODD Within FL090-530)\n\n  -DCT KUDAS-DCT ITAKA (PINMU TO ITAKA CRUISING LVL ODD Within FL290\n\n  -430).\n\n3. FPL AND ASSOCIATED MSG MUST BE SUBMITTED IN ADVANCE AND IN\n\n  FULL. IN ORDER TO PROVIDE SAFE AND ORGANIZED AIR TFC FLOW MAIN\n\n  AIR TRAFFIC MANAGEMENT CENTRE (MATMC) MAY IMPLEMENT TFC\n\n  REGULATIONS BY SUBMITTING SAM MSG WITH ASSIGNED Estimated TIME OVER\n\n  CRP FOR PLANNED FLT RTE.\n\n  ASSIGNED ESTIMATED TIME OVER CRP SPECIFIED IN SAM MSG ITEM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0,
+          47.0
+        ]
+      },
+      "properties": {
+        "title": "U1670/26F06 for None",
+        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\n18 AFTER ,,ETO/,, INDICATOR.\n\nUPON RECEIVING SAM MSG AIRLINES FLT OPS SER AND ATS IN Aerodrome OF\n\nDEP MUST TIMELY INFORM ACFT CREWS ABOUT REQUIREMENT TO\n\nADHERE TO ASSIGNED ESTIMATED TIME OVER CRP (ETO) Within 5 MIN."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.0,
+          47.0
+        ]
+      },
+      "properties": {
         "title": "U1670/26A06 for None",
         "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\n1. FLT RTE ESTABLISHED Within ROSTOV-NA-DONU (URRV) AND SAMARA (UWWW)\n\nFOR TFC WO CROSSING AKTOBE FIR (UATT):\n\n- ABAGI B105 NIMTA (ABAGI TO NIMTA TFC UNIDIRECTIONAL, CRUISING\n\n  LVL ODD Within FL135-540)-B105 NATIT-DCT MOLED (NIMTA TO MOLED TFC\n\n  UNIDIRECTIONAL, CRUISING LVL EVEN Within FL100-540).\n\n- OKMID-T778 TERDI-P165 DAFOS-P135 KRASNOARMEYSK NDB (KR)-\n\n  P135 ABNOT.\n\n- ABNOT-P135 UROBO-R807 MOLED (ABNOT TO MOLED CRUISING LVL EVEN\n\n  Within FL070-530).\n\n- MOLED-N50 LIDUS-G242 BABUR (MOLED TO BABUR CRUISING LVL EVEN\n\n  Within FL330-530).\n\n- MOLED-N50 LIDUS-G242 ZELENGA NDB (ZG)-DCT ITAKA (MOLED TO ITAKA\n\n  CRUISING LVL EVEN Within FL330-530)-DCT OBBUD-DCT AMKOL-DCT GOTIK-\n\n  DCT MEMZA-DCT VENFO-DCT BINOL (ITAKA TO BINOL CRUISING LVL EVEN\n\n  Within FL180-530).\n\n- MOLED-N50 LIDUS-G242 ZELENGA NDB (ZG)-DCT ITAKA (MOLED TOITAKA\n\n  CRUISING LVL EVEN Within FL330-530)-DCT KUDAS (ITAKA TO KUDAS\n\n  CRUISING LVL EVEN Within FL290-430)-N72 BISNA (KUDAS TO BISNA"
       }
@@ -96541,27 +96569,13 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          44.0,
-          47.0
+          43.0,
+          46.0
         ]
       },
       "properties": {
-        "title": "U1670/26E06 for None",
-        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nCRUISING LVL ODD FL290-430).\n\n- KUFAN DCT PIKAN (TFC UNIDIRECTIONAL, CRUISING LVL ODD Within\n\n  FL210-530).\n\n- MOTEG-B945 PINMU (MOTEG TO PINMU CRUISING LVL ODD Within FL090-530)\n\n  -DCT KUDAS-DCT ITAKA (PINMU TO ITAKA CRUISING LVL ODD Within FL290\n\n  -430).\n\n3. FPL AND ASSOCIATED MSG MUST BE SUBMITTED IN ADVANCE AND IN\n\n  FULL. IN ORDER TO PROVIDE SAFE AND ORGANIZED AIR TFC FLOW MAIN\n\n  AIR TRAFFIC MANAGEMENT CENTRE (MATMC) MAY IMPLEMENT TFC\n\n  REGULATIONS BY SUBMITTING SAM MSG WITH ASSIGNED Estimated TIME OVER\n\n  CRP FOR PLANNED FLT RTE.\n\n  ASSIGNED ESTIMATED TIME OVER CRP SPECIFIED IN SAM MSG ITEM"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          44.0,
-          47.0
-        ]
-      },
-      "properties": {
-        "title": "U1670/26F06 for None",
-        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\n18 AFTER ,,ETO/,, INDICATOR.\n\nUPON RECEIVING SAM MSG AIRLINES FLT OPS SER AND ATS IN Aerodrome OF\n\nDEP MUST TIMELY INFORM ACFT CREWS ABOUT REQUIREMENT TO\n\nADHERE TO ASSIGNED ESTIMATED TIME OVER CRP (ETO) Within 5 MIN."
+        "title": "U1671/26C03 for None",
+        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nDCT EVZUN (FROM ZELENGA NDB (ZG) TO EVZUN CRUISING LVL ODD\n\nWithin FL210-FL530)-DCT ZIZAR-DCT VAZLU-DCT UZZID (FROM EVZUN TO UZZID\n\nTFC UNIDIRECTIONAL, CRUISING LVL ODD Within FL330-FL530)-DCT NOKLI-N72\n\nTUSAB (FROM UZZID TO TUSAB TFC UNIDIRECTIONAL, CRUISING LVL ODD\n\nWithin FL090-FL530)-R807 UROBO-P135 ABNOT (FROM TUSAB TO ABNOT TFC\n\nUNIDIRECTIONAL, CRUISING LVL ODD Within FL070-FL530).\n\n- ZELENGA NDB (ZG)-G242 TEREK-G242 BABUR (FROM TEREK TO BABUR\n\nCRUISING LEVEL EVEN Within FL180-530)."
       }
     },
     {
@@ -96590,20 +96604,6 @@
       "properties": {
         "title": "U1671/26B03 for None",
         "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nZELENGA NDB (ZG) CRUISING LVL EVEN Within FL210-FL530)-G242 TEREK\n\n(LEFT TURN WITH RADIUS NOT EXCEEDING 10KM)-DCT ZELENGA NDB (ZG)\n\n(Within FL050-FL530).\n\n2. THE ONLY RTE FOR DEP FROM URWA Aerodrome:\n\n- ZELENGA NDB (ZG)-G242 TEREK (LEFT TURN WITH RADIUS NOT EXCEEDING\n\n10KM)-DCT ZELENGA NDB (ZG) (Within FL050-FL530)-DCT EVZUN\n\n(FROM ZELENGA NDB (ZG) TO EVZUN CRUISING LVL ODD Within FL210-FL530)-\n\nDCT ZIZAR-DCT VAZLU-DCT UZZID (FROM EVZUN TO UZZID TFC\n\nUNIDIRECTIONAL, CRUISING LVL ODD Within FL330-FL530)-DCT NOKLI-N72\n\nTUSAB (FROM UZZID TO TUSAB TFC UNIDIRECTIONAL, CRUISING LVL ODD\n\nWithin FL090-FL530)-N72 VOLGOGRAD/GUMRAK VORDME (WGD) (FROM TUSAB\n\nTO VOLGOGRAD/GUMRAK VORDME (WGD) TFC UNIDIRECTIONAL, CRUISING LVL\n\nODD Within FL090-FL530)-G481 OBABI-DCT VUVNE-DCT GEKPA (FROM OBABI TO\n\nGEKPA TFC UNIDIRECTIONAL, CRUISING LVL ODD Within FL210-FL530).\n\n- ZELENGA NDB (ZG)-G242 TEREK (LEFT TURN WITH RADIUS NOT EXCEEDING\n\n10KM)-DCT ZELENGA NDB (ZG) (Within FL050-FL530)-"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          43.0,
-          46.0
-        ]
-      },
-      "properties": {
-        "title": "U1671/26C03 for None",
-        "text": "From: 2026-11-30 06:40:00+00:00\nTo: 2027-04-14 23:59:00+00:00\n\nDCT EVZUN (FROM ZELENGA NDB (ZG) TO EVZUN CRUISING LVL ODD\n\nWithin FL210-FL530)-DCT ZIZAR-DCT VAZLU-DCT UZZID (FROM EVZUN TO UZZID\n\nTFC UNIDIRECTIONAL, CRUISING LVL ODD Within FL330-FL530)-DCT NOKLI-N72\n\nTUSAB (FROM UZZID TO TUSAB TFC UNIDIRECTIONAL, CRUISING LVL ODD\n\nWithin FL090-FL530)-R807 UROBO-P135 ABNOT (FROM TUSAB TO ABNOT TFC\n\nUNIDIRECTIONAL, CRUISING LVL ODD Within FL070-FL530).\n\n- ZELENGA NDB (ZG)-G242 TEREK-G242 BABUR (FROM TEREK TO BABUR\n\nCRUISING LEVEL EVEN Within FL180-530)."
       }
     },
     {
