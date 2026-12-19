@@ -19607,8 +19607,8 @@
         ]
       },
       "properties": {
-        "title": "G0411/26 for Khrabrovo Airport",
-        "text": "From: 2026-09-17 08:50:00+00:00\nTo: 2026-12-19 23:59:00+00:00\n\nGround Based Augmentation System Channel 20665/Channel 21076: IAC GNSS Landing System Runway 06/24 Procedure NOT PROVIDED\n\n(Aeronautical Information Publication Aerodrome 2.1 UMKK-155, 156)."
+        "title": "G0551/26 for Khrabrovo Airport",
+        "text": "From: 2026-12-18 11:20:00+00:00\nTo: 2027-03-20 23:59:00+00:00\n\nGround Based Augmentation System Channel 20665/Channel 21076: IAC GNSS Landing System Runway 06/24 Procedure NOT PROVIDED\n\n(Aeronautical Information Publication Aerodrome 2.1 UMKK-155, 156)."
       }
     },
     {
@@ -50418,20 +50418,6 @@
     {
       "type": "Feature",
       "geometry": {
-        "type": "Point",
-        "coordinates": [
-          50.15,
-          53.5
-        ]
-      },
-      "properties": {
-        "title": "G0420/26 for Kurumoch International Airport",
-        "text": "From: 2026-09-22 07:40:00+00:00\nTo: 2026-12-31 23:59:00+00:00\n\nSAMARA FIR: INTERRUPTION Possible IN Global Navigation Satellite System Operation."
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
@@ -50957,6 +50943,20 @@
       "properties": {
         "title": "G0504/26 for Kurumoch International Airport",
         "text": "From: 2026-11-18 06:12:00+00:00\nTo: 2027-02-18 23:59:00+00:00\n\nGround Based Augmentation System Channel 21898: IAC GNSS Landing System Runway 33 Procedure NOT PROVIDED.\n\n(Aeronautical Information Publication Aerodrome 2.1 UWWW-156, 158)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.15,
+          53.5
+        ]
+      },
+      "properties": {
+        "title": "G0550/26 for Kurumoch International Airport",
+        "text": "From: 2026-12-18 10:00:00+00:00\nTo: 2027-03-31 23:59:00+00:00\n\nSAMARA FIR: INTERRUPTION Possible IN Global Navigation Satellite System Operation."
       }
     }
   ]
